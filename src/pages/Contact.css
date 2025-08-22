@@ -1,0 +1,27 @@
+.form:hover{
+    border: 2px solid red;
+    transform: scale(1.05);
+    color: black;
+}
+.fform{
+    border: 2px solid ;
+    padding: 35px;
+    width: 300px;
+    border-radius: 20px;
+    margin: auto;
+    animation: ffo 20s infinite;
+    text-align: center;
+}
+@keyframes ffo{
+    0%,60%{border-color: rgb(224, 213, 50);}
+    20%,80%{border-color: rgb(255, 0, 0);}
+    40%,100%{border-color: rgb(40, 196, 40);}
+}
+.btn1{
+    background-color: red;
+    padding: 3px 5px;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    width: 200px;
+}

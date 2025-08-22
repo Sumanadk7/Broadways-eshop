@@ -1,0 +1,31 @@
+.img1{width: 100px;
+height: 60px;}
+
+.ff{font-size: large;color: blue;}
+.ii{font-size: large;color: rgb(209, 23, 85);}
+.yy{font-size: large;color: rgb(209, 23, 85);}
+.tt{font-size: large;color: rgb(0, 183, 255);}
+
+.ff:hover,.ii:hover,.yy:hover,.tt:hover{transform: scale(1.15);}
+
+.aa{text-decoration: none;color: white;font-size: larger;}
+.aa.active{
+    color: black !important;
+}
+.search{
+    padding: 5px 15px;
+    border-radius:5px;
+    border: none;
+}
+.seea{
+    background-color: transparent;
+    border: none;
+    color: white;
+}
+.ss{display: none;}
+
+@media (max-width:400px){
+    form{display: none;}
+    .ss{display: block; font-size: medium;}
+    .aa{font-size: medium;}
+}
